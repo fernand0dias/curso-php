@@ -1,0 +1,17 @@
+{
+    "name": "ferna/curso-php",
+    "autoload": {
+        "psr-4": {
+            "Ferna\\CursoPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Fernando",
+            "email": "fernando_dias99@hotmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
